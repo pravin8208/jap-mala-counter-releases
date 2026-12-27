@@ -16,7 +16,7 @@ A calm, distraction-free Android chanting and mala counter designed for daily fo
 <!-- Upload your phone screenshots to a screenshots/ folder and update the filenames -->
 | Home Counter | Daily Goal / Settings |
 | :---: | :---: |
-| ![Home Counter](screenshots/home.png) | ![Daily Goal](screenshots/goal.png) |
+| ![Home Counter](home.png) | ![Daily Goal](goal.png) |
 
 ---
 
